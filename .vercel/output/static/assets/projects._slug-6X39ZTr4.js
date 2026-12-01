@@ -1,1 +1,0 @@
-import{c as e,l as t}from"./index-BfPmgK9R.js";var n=t(),r=()=>(0,n.jsxs)(`div`,{className:`mx-auto max-w-7xl px-6 py-32 md:px-10`,children:[(0,n.jsx)(`h1`,{className:`text-5xl`,children:`Project not found`}),(0,n.jsx)(e,{to:`/projects`,className:`eyebrow mt-6 inline-block`,children:`← All projects`})]});export{r as notFoundComponent};

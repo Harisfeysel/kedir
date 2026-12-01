@@ -1,17 +1,18 @@
 
-// @lovable.dev/vite-tanstack-config already includes the required plugins.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
+import netlify from "@netlify/vite-plugin-tanstack-start";
 
 export default defineConfig({
   tanstackStart: {
     server: { entry: "server" },
   },
 
-  nitro: {
-    preset: "vercel",
-  },
+  // Disable Lovable's separate Nitro build.
+  nitro: false,
 
   vite: {
+    plugins: [netlify()],
+
     ssr: {
       noExternal: [
         "@supabase/supabase-js",
